@@ -7,7 +7,7 @@ spec:
   project: default
   source:
     repoURL: 'https://github.com/cdn-pawz-hu/infra.git'
-    path: apps/nginx
+    path: k8s/apps/nginx
     targetRevision: HEAD
   destination:
     server: 'https://kubernetes.default.svc'
